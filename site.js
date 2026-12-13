@@ -145,7 +145,7 @@ document.getElementById("compartilhar").href =
 // Barra do topo fica sólida depois que o topo verde sai da tela
 const barraTopo = document.getElementById("barra-topo");
 new IntersectionObserver(([e]) => barraTopo.classList.toggle("solida", !e.isIntersecting), {
-  rootMargin: "-64px 0px 0px 0px",
+  rootMargin: "-80px 0px 0px 0px",
 }).observe(document.getElementById("topo"));
 
 // O mapa desenha a rota uma vez, quando aparece

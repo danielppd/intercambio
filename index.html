@@ -35,7 +35,8 @@
   <a class="doar" href="#pix">Doar</a>
 </nav>
 
-<!-- ============ TOPO ============ -->
+<!-- ============ ABERTURA: topo verde + pedido ============ -->
+<div class="abertura" id="abertura">
 <header class="topo" id="topo">
   <div class="atrio"><img src="assets/img/atrio.webp" alt="" width="1200" height="802" fetchpriority="high"></div>
   <div class="miolo">
@@ -49,9 +50,7 @@
   </div>
 </header>
 
-<main>
-<!-- ============ PEDIDO ============ -->
-<section class="pedido miolo">
+<section class="pedido">
   <div class="apresenta">
     <img class="selfie" src="assets/img/selfie.webp" alt="Daniel sorrindo num parque em São Paulo" width="680" height="850">
     <h2 class="ask">Me ajuda a chegar lá?</h2>
@@ -80,7 +79,9 @@
   <p class="qualquer"><b>Qualquer valor ajuda.</b> Compartilhar também
     <svg class="coracao" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>
   </p>
-  <div class="vai-para">
+</section>
+<div class="vai-para">
+  <div class="vai-para-dentro">
     <span class="rotulo">Sua ajuda vai para</span>
     <ul>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5V20h-17zM9.5 20v-6h5v6"/></svg>Moradia</li>
@@ -89,20 +90,20 @@
     </ul>
     <p>São os principais custos de antes da viagem, pagos de uma vez. Para me manter por lá, sigo trabalhando.</p>
   </div>
-</section>
+</div>
+</div>
 
-<!-- ============ PRAZER ============
-     Texto provisório: reescreva os parágrafos abaixo do seu jeito. -->
+<main>
+<!-- ============ PRAZER ============ -->
 <section class="prazer miolo">
   <div class="prazer-texto">
     <h2>Prazer, Daniel.</h2>
-    <span class="nota-rascunho">Texto provisório, reescreva no index.html</span>
-    <p class="destaque">Sou de Fortaleza, moro em São Paulo há cerca de três anos e estudo Engenharia de Computação no Inteli, com bolsa integral.</p>
-    <p>Intercâmbio é um sonho que tenho desde antes de entrar na faculdade, e ainda está caindo a ficha de que vai acontecer. Trabalhei o ano todo e já juntei uma parte, a vaquinha é para completar o começo.</p>
+    <p class="destaque">Saí de Fortaleza há cerca de três anos e vim morar em São Paulo para estudar Engenharia de Computação no Inteli, com bolsa integral.</p>
+    <p>Intercâmbio é um sonho que tenho desde antes de entrar na faculdade, foi inclusive determinante na escolha dela, e ainda está caindo a ficha de que vai acontecer. Por sempre ter isso em mente, trabalhei o ano todo e já juntei uma parte do que preciso, a vaquinha é para completar o começo.</p>
   </div>
   <div class="colagem">
-    <figure class="foto" data-vaga="Uma foto sua de que você gosta" data-arquivo="eu-1.jpg"><img src="assets/img/eu-1.jpg" alt="Daniel" loading="lazy"></figure>
-    <figure class="foto" data-vaga="Você com a família" data-arquivo="eu-2.jpg"><img src="assets/img/eu-2.jpg" alt="Daniel com a família" loading="lazy"></figure>
+    <img class="recorte" src="assets/img/eu-crianca.webp" alt="Daniel criança, sorrindo e fazendo hang loose" width="640" height="889" loading="lazy">
+    <figure class="foto larga"><img src="assets/img/eu-familia.webp" alt="Daniel com a família e o gato" width="1200" height="675" loading="lazy"></figure>
   </div>
 </section>
 
@@ -113,13 +114,12 @@
     <div class="rota-texto">
       <h2>A rota até aqui</h2>
       <ol class="marcos">
-        <li class="cidade-marco"><b>Fortaleza</b><span>De onde eu vim.</span></li>
-        <li class="cidade-marco"><b>São Paulo</b><span>A maior mudança da minha vida, há cerca de três anos.</span></li>
-        <li><em class="quando">desde fev. de 2024</em><b>Inteli</b><span>Engenharia de Computação, com bolsa integral.</span></li>
+        <li class="cidade-marco"><b>Fortaleza</b><span>Minha terra, onde tudo começou.</span></li>
+        <li class="cidade-marco"><em class="quando">desde fev. de 2024</em><b>São Paulo</b><span>Vim para estudar Engenharia de Computação no Inteli, com bolsa integral.</span></li>
         <li><em class="quando">mar. de 2025 a jul. de 2026</em><b>Inteli Consulting Society</b><span>Cofundei e presidi o clube de consultoria.</span></li>
         <li><em class="quando">jul. de 2025</em><b>Citrino Ventures</b><span>Estágio de férias em venture capital.</span></li>
         <li><em class="quando">jan. a mai. de 2026</em><b>Alvarez &amp; Marsal</b><span>Estágio em Digital e IA.</span></li>
-        <li><em class="quando">desde mai. de 2026</em><b>Barte</b><span>Forward Deployed Engineer.</span></li>
+        <li><em class="quando">desde mai. de 2026</em><b>Barte</b><span>Construindo uma nova vertical de AI Services.</span></li>
         <li class="cidade-marco destino-marco"><em class="quando">fev. a jul. de 2027</em><b>Eindhoven</b><span>Um semestre na Fontys University.</span></li>
       </ol>
     </div>
@@ -154,7 +154,7 @@
 <section class="pix" id="pix">
   <div class="miolo pix-grade">
     <div>
-      <h2>Faz parte dessa viagem?</h2>
+      <h2>Cada Pix me deixa mais perto.</h2>
       <p class="destaque">Qualquer valor ajuda. Não tem mínimo, e tudo o que você mandar chega inteiro.</p>
       <ol class="passos">
         <li>Copie a chave abaixo.</li>
@@ -183,18 +183,6 @@
   <details>
     <summary>A bolsa não cobre o intercâmbio?</summary>
     <p>A bolsa cobre a mensalidade, e por isso não pago nada à Fontys. Moradia, passagens, seguro saúde e alimentação ficam por minha conta.</p>
-  </details>
-  <details>
-    <summary>Por que não usar uma plataforma de vaquinha?</summary>
-    <p>As plataformas cobram taxa e demoram para liberar o dinheiro. Pelo Pix, tudo o que você manda chega inteiro e na hora, numa conta que abri só para isso.</p>
-  </details>
-  <details>
-    <summary>Como você vai prestar contas?</summary>
-    <p>A conta da vaquinha começou do zero e só recebe as doações. Atualizo o total aqui no site, e no fim conto quanto entrou e para onde foi.</p>
-  </details>
-  <details>
-    <summary>Meu nome vai aparecer em algum lugar?</summary>
-    <p>Não. Só divulgo nome ou valor de quem doou se a pessoa deixar.</p>
   </details>
   <details>
     <summary>Não posso doar agora. Tem outro jeito de ajudar?</summary>

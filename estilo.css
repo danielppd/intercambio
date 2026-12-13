@@ -83,11 +83,11 @@ main>section{padding-block:72px}
 .rota .fim i{width:15px;height:15px;margin-top:-1px;background:#fff}
 .rota small{display:block;font-size:14px;font-weight:400;color:var(--musgo);margin-top:2px}
 .topo .rota{margin-bottom:44px}
-h1{font-size:clamp(46px,13vw,104px);line-height:.98;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(40px,11.5vw,72px);line-height:.98;letter-spacing:-.035em;text-wrap:balance}
 .sub{margin-top:20px;max-width:26em;color:var(--musgo);font-size:19px}
 
 /* ---------- pedido ---------- */
-main>.pedido{padding-top:0;padding-bottom:64px}
+.pedido{width:100%;max-width:720px;margin-inline:auto;padding:0 var(--lado) 26px}
 .apresenta{display:grid;grid-template-columns:140px 1fr;gap:18px;align-items:end;margin-bottom:28px}
 .selfie{margin-top:-72px;position:relative;width:140px;aspect-ratio:4/5;object-fit:cover;border-radius:14px;
   border:6px solid var(--papel);box-shadow:0 14px 32px rgba(15,44,32,.28);background:var(--musgo);transform:rotate(-2.5deg)}
@@ -132,7 +132,8 @@ main>.pedido{padding-top:0;padding-bottom:64px}
   padding:3px 9px;border-radius:99px;background:#fff;box-shadow:inset 0 0 0 1px var(--musgo)}
 
 /* ---------- para onde vai (discreto, abaixo do bilhete) ---------- */
-.vai-para{margin-top:26px;padding-top:20px;border-top:2px solid var(--linha);font-size:17px;color:var(--cinza)}
+.vai-para{width:100%;max-width:720px;margin:0 auto;padding:0 var(--lado) 64px;font-size:17px;color:var(--cinza)}
+.vai-para-dentro{padding-top:20px;border-top:2px solid var(--linha)}
 .vai-para ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
 .vai-para li{display:flex;align-items:center;gap:7px;padding:7px 13px 7px 10px;border-radius:99px;background:var(--nevoa);
   color:var(--pinho);font-weight:600;font-size:16px}
@@ -144,11 +145,11 @@ main>.prazer{padding-block:8px 64px}
 .nota-rascunho{display:none}
 .rascunho .nota-rascunho{display:inline-block;margin-bottom:14px;padding:2px 10px;border-radius:99px;border:1.5px dashed var(--folha);
   font-size:15px;font-weight:500;color:var(--folha)}
-.colagem{display:grid;grid-template-columns:1fr 1fr;max-width:320px;margin:34px auto 0}
-.colagem .foto{border:6px solid #fff;box-shadow:0 14px 30px rgba(15,44,32,.2)}
-.colagem .foto:first-child{transform:rotate(-3deg);z-index:1}
-.colagem .foto:last-child{transform:rotate(2.5deg) translate(-10px,22px)}
-.rascunho .colagem .foto.vaga{border:2px dashed var(--folha);font-size:14px}
+.colagem{position:relative;max-width:420px;margin:34px auto 0;padding:0 0 0 34%}
+.colagem .foto{border:6px solid #fff;box-shadow:0 14px 30px rgba(15,44,32,.2);transform:rotate(2deg)}
+.colagem .recorte{position:absolute;left:-6px;bottom:-22px;width:46%;height:auto;z-index:1;transform:rotate(-5deg);
+  filter:drop-shadow(0 8px 14px rgba(15,44,32,.28))}
+main>.prazer{padding-bottom:84px}
 
 /* ---------- rota: linha do tempo + mapa ---------- */
 main>.rota-sec{background:var(--pinho);color:var(--musgo);padding-block:64px}
@@ -186,6 +187,7 @@ html:not(.rascunho) .quando.falta{display:none}
 .marcos .cidade-marco{padding-bottom:20px}
 .marcos .cidade-marco::before{left:0;top:8px;width:16px;height:16px;background:var(--musgo);box-shadow:0 0 0 4px var(--pinho)}
 .marcos .cidade-marco b{font:600 30px/1.05 var(--titulo);letter-spacing:-.03em;margin-bottom:2px}
+.marcos .cidade-marco:has(.quando)::before{top:27px}
 .marcos .destino-marco{padding-bottom:0;margin-top:6px}
 .marcos .destino-marco::before{top:27px;background:#fff;box-shadow:0 0 0 4px var(--pinho),0 0 0 5.500px rgba(255,255,255,.6)}
 
@@ -247,20 +249,10 @@ main>.obrigado{padding-top:24px}
   .miolo{max-width:1040px}
   main>section{padding-block:110px}
   .barra-topo{padding-inline:40px}
-  .topo{padding:140px 0 170px}
-  .topo .rota{margin-bottom:80px;max-width:720px}
   .rota li{font-size:18px}
-  h1{max-width:10.5em}
   .sub{font-size:22px}
-  main>.pedido{display:grid;grid-template-columns:1fr 460px;gap:56px;align-items:start;padding-bottom:90px}
-  .apresenta{grid-template-columns:230px 1fr;gap:30px;margin:0}
-  .selfie{width:230px;margin-top:-120px}
-  .bilhete-sombra{margin-top:-90px;position:relative;grid-row:1/4;grid-column:2}
-  .qualquer{grid-column:1;margin-top:0}
-  .vai-para{grid-column:1}
   main>.prazer{display:grid;grid-template-columns:1.4fr 1fr;gap:64px;align-items:center;padding-block:20px 100px}
   .colagem{margin-top:0}
-  main>.prazer:not(:has(.colagem)){display:block;max-width:820px}
   main>.rota-sec{padding-block:96px}
   .rota-grade{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
   .rota-texto{display:block}
@@ -275,6 +267,36 @@ main>.obrigado{padding-top:24px}
   .qr img{width:260px}
   .perguntas{max-width:820px}
   .obrigado .botao{width:auto;min-width:340px;display:inline-flex}
+}
+
+/* ---------- abertura dividida: verde à esquerda, pedido à direita ---------- */
+@media (min-width:980px){
+  .abertura{display:grid;grid-template-columns:58fr 42fr;grid-template-rows:1fr auto;min-height:100vh}
+  .topo{grid-column:1;grid-row:1/3;padding:110px 56px 230px;display:flex;align-items:center}
+  .topo .miolo{max-width:620px;margin:0 auto;padding:0}
+  .topo .rota{margin-bottom:52px}
+  h1{font-size:clamp(48px,5vw,76px)}
+  .sub{font-size:21px}
+  .pedido{grid-column:2;grid-row:1/3;max-width:none;margin:0;padding:92px 48px 48px;display:flex;flex-direction:column;justify-content:center;background:var(--papel)}
+  .pedido>*{width:100%;max-width:440px;margin-inline:auto}
+  .apresenta{grid-template-columns:190px 1fr;gap:26px;align-items:center;margin-bottom:18px}
+  .selfie{width:190px;margin-top:0}
+  .ask{font-size:44px;margin:0}
+  .qualquer{order:1;margin:0 auto 24px}
+  .bilhete-sombra{order:2}
+  .bilhete{--canhoto:176px}
+  .bilhete-corpo{padding:20px 22px 22px}
+  .bilhete-canhoto{padding:18px 22px}
+  .valores strong{font-size:58px}
+  .botao{min-height:54px}
+  .barra-topo:not(.solida) .doar{color:#fff;background:var(--pinho)}
+  /* "Sua ajuda vai para" assenta na base do lado verde */
+  .vai-para{grid-column:1;grid-row:2;position:relative;z-index:1;max-width:none;margin:0;padding:0 56px 48px;color:var(--musgo)}
+  .vai-para-dentro{max-width:620px;margin:0 auto;border-top-color:rgba(201,221,207,.3)}
+  .vai-para .rotulo{color:var(--musgo)}
+  .vai-para li{background:rgba(255,255,255,.12);color:#fff}
+  .vai-para p{max-width:30em}
+  main>.prazer{padding-top:100px}
 }
 
 @media (prefers-reduced-motion:reduce){
