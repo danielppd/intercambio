@@ -145,10 +145,9 @@ main>.prazer{padding-block:8px 64px}
 .nota-rascunho{display:none}
 .rascunho .nota-rascunho{display:inline-block;margin-bottom:14px;padding:2px 10px;border-radius:99px;border:1.5px dashed var(--folha);
   font-size:15px;font-weight:500;color:var(--folha)}
-.colagem{position:relative;max-width:420px;margin:34px auto 0;padding:0 0 0 34%}
-.colagem .foto{border:6px solid #fff;box-shadow:0 14px 30px rgba(15,44,32,.2);transform:rotate(2deg)}
-.colagem .recorte{position:absolute;left:-6px;bottom:-22px;width:46%;height:auto;z-index:1;transform:rotate(-5deg);
-  filter:drop-shadow(0 8px 14px rgba(15,44,32,.28))}
+.colagem{max-width:420px;margin:34px auto 0}
+.colagem .foto{border:6px solid #fff;box-shadow:0 14px 30px rgba(15,44,32,.2);transform:rotate(1.5deg);aspect-ratio:5/4}
+.colagem .antiga{aspect-ratio:596/528;position:relative;z-index:1;width:56%;margin:-11% 0 0 -8px;transform:rotate(-4deg)}
 main>.prazer{padding-bottom:84px}
 
 /* ---------- rota: linha do tempo + mapa ---------- */
