@@ -189,6 +189,12 @@ html:not(.rascunho) .quando.falta{display:none}
 .marcos .cidade-marco::before{left:0;top:8px;width:16px;height:16px;background:var(--musgo);box-shadow:0 0 0 4px var(--pinho)}
 .marcos .cidade-marco b{font:600 30px/1.05 var(--titulo);letter-spacing:-.03em;margin-bottom:2px}
 .marcos .cidade-marco:has(.quando)::before{top:27px}
+.marcos li:has(.selo){padding-right:98px;min-height:100px}
+.marcos .selo{position:absolute;right:2px;top:0;width:82px;height:82px;object-fit:cover;border:4px solid #fff;border-radius:8px;
+  box-shadow:0 8px 18px rgba(0,0,0,.3);transform:rotate(4deg)}
+.marcos li:has(.largo){padding-right:122px}
+.marcos .selo.largo{width:108px;height:81px}
+.marcos li:nth-child(odd) .selo{transform:rotate(-5deg);right:10px}
 .marcos .destino-marco{padding-bottom:0;margin-top:6px}
 .marcos .destino-marco::before{top:27px;background:#fff;box-shadow:0 0 0 4px var(--pinho),0 0 0 5.500px rgba(255,255,255,.6)}
 
@@ -259,6 +265,10 @@ main>.obrigado{padding-top:24px}
   .rota-texto{display:block}
   .mapa-svg{order:0;max-width:none;margin:0;position:sticky;top:100px}
   .marcos li{font-size:17px}
+  .marcos li:has(.selo){padding-right:124px;min-height:112px}
+  .marcos .selo{width:98px;height:98px}
+  .marcos li:has(.largo){padding-right:152px}
+  .marcos .selo.largo{width:128px;height:96px}
   main>.galeria{padding-block:100px 80px}
   .pilhas{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;overflow:visible;max-width:1040px;margin-inline:auto;padding:36px var(--lado) 0}
   .pilha{width:auto}
