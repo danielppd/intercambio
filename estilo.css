@@ -194,6 +194,7 @@ html:not(.rascunho) .quando.falta{display:none}
   box-shadow:0 8px 18px rgba(0,0,0,.3);transform:rotate(4deg)}
 .marcos li:has(.largo){padding-right:122px}
 .marcos .selo.largo{width:108px;height:81px}
+.marcos .selo.logo{object-fit:contain;background:#fff;padding:9px}
 .marcos li:nth-child(odd) .selo{transform:rotate(-5deg);right:10px}
 .marcos .destino-marco{padding-bottom:0;margin-top:6px}
 .marcos .destino-marco::before{top:27px;background:#fff;box-shadow:0 0 0 4px var(--pinho),0 0 0 5.500px rgba(255,255,255,.6)}
