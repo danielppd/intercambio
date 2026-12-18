@@ -92,7 +92,7 @@ document.querySelectorAll("[data-ate]").forEach((el) => {
 });
 
 // Progresso: edite o progresso.json para atualizar
-const reais = (v) => "R$ " + v.toLocaleString("pt-BR");
+const reais = (v) => "R$ " + v.toLocaleString("pt-BR", Number.isInteger(v) ? {} : { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const preenche = (seletor, texto) =>
   document.querySelectorAll(seletor).forEach((el) => (el.textContent = texto));
 fetch("progresso.json", { cache: "no-store" })
